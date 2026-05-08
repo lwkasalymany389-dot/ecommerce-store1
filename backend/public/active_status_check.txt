@@ -1,0 +1,18 @@
+=== Products Status ===
+ID: 1, Name: Wireless Bluetooth Headphones, Status: active, is_active: 1, is_featured: 1
+ID: 2, Name: Smart Watch Pro, Status: active, is_active: 1, is_featured: 1
+ID: 3, Name: Premium Cotton T-Shirt, Status: active, is_active: 1, is_featured: 0
+ID: 4, Name: Modern Desk Lamp, Status: active, is_active: 1, is_featured: 1
+ID: 5, Name: Running Shoes, Status: active, is_active: 1, is_featured: 1
+ID: 6, Name: Laptop Stand, Status: active, is_active: 1, is_featured: 0
+ID: 7, Name: Wireless Mouse, Status: active, is_active: 1, is_featured: 0
+ID: 8, Name: Gaming Keyboard, Status: active, is_active: 1, is_featured: 0
+ID: 9, Name: Yoga Mat, Status: active, is_active: 1, is_featured: 0
+ID: 10, Name: Novel Book, Status: active, is_active: 1, is_featured: 0
+
+=== Categories Status ===
+ID: 1, Name: Electronics, is_active: 1, featured: 1, is_featured: 1
+ID: 2, Name: Clothing, is_active: 1, featured: 1, is_featured: 1
+ID: 3, Name: Home & Garden, is_active: 1, featured: 1, is_featured: 1
+ID: 4, Name: Sports, is_active: 1, featured: 1, is_featured: 0
+ID: 5, Name: Books, is_active: 1, featured: 1, is_featured: 0

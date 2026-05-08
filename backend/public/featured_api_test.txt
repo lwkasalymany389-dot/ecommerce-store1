@@ -1,0 +1,23 @@
+=== Featured Products API Test ===
+Featured products count: 4
+
+Product 1: Wireless Bluetooth Headphones
+  Primary Image URL: https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400
+  Images count: 1
+  First image: https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400
+
+Product 2: Smart Watch Pro
+  Primary Image URL: https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400
+  Images count: 1
+  First image: https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400
+
+Product 3: Premium Cotton T-Shirt
+  Primary Image URL: https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400
+  Images count: 1
+  First image: https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400
+
+Product 4: Modern Desk Lamp
+  Primary Image URL: https://images.unsplash.com/photo-1560343090-f0409e92791a?w=400
+  Images count: 1
+  First image: https://images.unsplash.com/photo-1560343090-f0409e92791a?w=400
+

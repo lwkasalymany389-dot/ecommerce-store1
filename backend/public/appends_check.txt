@@ -1,0 +1,7 @@
+=== Product Model Array Keys ===
+Keys: id, category_id, name_en, name_ar, description_en, description_ar, slug, sku, brand, status, price, compare_price, stock, is_active, is_featured, is_digital, has_discount, discount_percentage, discount_start, discount_end, views, sales, rating, reviews_count, created_at, updated_at, track_quantity, quantity, weight, dimensions, featured, has_variants, meta_title, meta_description, low_stock_threshold, primary_image_url, display_price, is_in_stock, images, primary_image
+
+=== Image Fields ===
+primary_image_url: https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400
+images count: 1
+first image: https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400

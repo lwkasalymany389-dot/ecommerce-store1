@@ -1,0 +1,52 @@
+=== Products Table Columns ===
+id: 1
+category_id: 1
+name_en: Wireless Bluetooth Headphones
+name_ar: سماعات بلوتوث لاسلكية
+description_en: High-quality wireless headphones with noise cancellation and long battery life.
+description_ar: سماعات لاسلكية عالية الجودة مع إلغاء الضوضاء وعمر بطارية طويل.
+slug: wireless-bluetooth-headphones
+sku: WBH-001
+brand: TechSound
+status: active
+price: 149.99
+compare_price: 199.99
+stock: 50
+is_active: 1
+is_featured: 1
+is_digital: 0
+has_discount: 1
+discount_percentage: 25.00
+discount_start: 
+discount_end: 
+views: 0
+sales: 0
+rating: 4.50
+reviews_count: 120
+created_at: 2026-04-16 00:17:30
+updated_at: 2026-04-16 22:43:01
+track_quantity: 0
+quantity: 0
+weight: 
+dimensions: 
+featured: 1
+has_variants: 0
+meta_title: 
+meta_description: 
+low_stock_threshold: 10
+
+=== Categories Table Columns ===
+id: 1
+name_en: Electronics
+name_ar: الإلكترونيات
+description_en: Electronic devices and accessories
+description_ar: الأجهزة الإلكترونية والإكسسوارات
+slug: electronics
+image: https://images.unsplash.com/photo-1498049794561-7780e7231661?w=400
+parent_id: 
+is_active: 1
+featured: 1
+is_featured: 1
+sort_order: 0
+created_at: 2026-04-16 00:17:30
+updated_at: 2026-04-16 00:17:30

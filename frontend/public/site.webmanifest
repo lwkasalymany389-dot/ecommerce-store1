@@ -1,0 +1,10 @@
+{
+  "name": "E-Commerce Store | متجر إلكتروني",
+  "short_name": "متجر إلكتروني",
+  "description": "Best online shopping experience with multilingual support",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary"
+}

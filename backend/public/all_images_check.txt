@@ -1,0 +1,13 @@
+=== All Products Images Check ===
+Total products: 10
+
+Product 1 (Wireless Bluetooth Headphones): HAS IMAGE - https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=400
+Product 2 (Smart Watch Pro): HAS IMAGE - https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400
+Product 3 (Premium Cotton T-Shirt): HAS IMAGE - https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400
+Product 4 (Modern Desk Lamp): HAS IMAGE - https://images.unsplash.com/photo-1560343090-f0409e92791a?w=400
+Product 5 (Running Shoes): HAS IMAGE - https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400
+Product 6 (Laptop Stand): HAS IMAGE - https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400
+Product 7 (Wireless Mouse): HAS IMAGE - https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400
+Product 8 (Gaming Keyboard): HAS IMAGE - https://images.unsplash.com/photo-1587829741301-dc798b91add1?w=400
+Product 9 (Yoga Mat): HAS IMAGE - https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400
+Product 10 (Novel Book): HAS IMAGE - https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400

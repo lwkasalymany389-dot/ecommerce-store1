@@ -1,0 +1,18 @@
+=== Categories in Database ===
+ID: 1, Name EN: Electronics, Name AR: الإلكترونيات, Image: https://images.unsplash.com/photo-1498049794561-7780e7231661?w=400, Featured: 1
+ID: 2, Name EN: Clothing, Name AR: الملابس, Image: https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400, Featured: 1
+ID: 3, Name EN: Home & Garden, Name AR: المنزل والحديقة, Image: https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400, Featured: 1
+ID: 4, Name EN: Sports, Name AR: الرياضة, Image: https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=400, Featured: 0
+ID: 5, Name EN: Books, Name AR: الكتب, Image: https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=400, Featured: 0
+
+=== Products in Database ===
+ID: 1, Name EN: Wireless Bluetooth Headphones, Name AR: سماعات بلوتوث لاسلكية, Category ID: 1, Featured: 1
+ID: 2, Name EN: Smart Watch Pro, Name AR: ساعة ذكية احترافية, Category ID: 1, Featured: 1
+ID: 3, Name EN: Premium Cotton T-Shirt, Name AR: تيشيرت قطني ممتاز, Category ID: 2, Featured: 0
+ID: 4, Name EN: Modern Desk Lamp, Name AR: مصباح مكتب حديث, Category ID: 3, Featured: 1
+ID: 5, Name EN: Running Shoes, Name AR: حذاء رياضي للجري, Category ID: 2, Featured: 1
+ID: 6, Name EN: Laptop Stand, Name AR: حامل لابتوب, Category ID: 1, Featured: 0
+ID: 7, Name EN: Wireless Mouse, Name AR: ماوس لاسلكي, Category ID: 1, Featured: 0
+ID: 8, Name EN: Gaming Keyboard, Name AR: لوحة مفاتيح للألعاب, Category ID: 1, Featured: 0
+ID: 9, Name EN: Yoga Mat, Name AR: حصيرة يوغا, Category ID: 4, Featured: 0
+ID: 10, Name EN: Novel Book, Name AR: رواية, Category ID: 5, Featured: 0

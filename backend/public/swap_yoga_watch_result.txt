@@ -1,0 +1,7 @@
+BEFORE:
+Product 2 (Smart Watch): https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400
+Product 9 (Yoga Mat): https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400
+
+AFTER:
+Product 2 (Smart Watch): https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400
+Product 9 (Yoga Mat): https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400
